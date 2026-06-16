@@ -41,6 +41,6 @@ jobs:
         run: npx playwright install chromium msedge
 
       - name: Install gh-aw extension
-        uses: github/gh-aw/actions/setup-cli@v0.79.4
+        uses: github/gh-aw/actions/setup-cli@v0.79.9
         with:
           version: v0.41.1
