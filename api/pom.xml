@@ -28,7 +28,7 @@
 	</scm>
 	<properties>
 		<java.version>21</java.version>
-		<springdoc.version>3.0.3</springdoc.version>
+		<springdoc.version>3.1.0</springdoc.version>
 	</properties>
 	<dependencies>
 		<!-- Spring Boot Starter Web -->
@@ -53,7 +53,7 @@
 		<dependency>
 			<groupId>org.xerial</groupId>
 			<artifactId>sqlite-jdbc</artifactId>
-			<version>3.53.2.0</version>
+			<version>3.53.2.1</version>
 		</dependency>
 
 		<!-- Hibernate SQLite Dialect -->
